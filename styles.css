@@ -16,3 +16,8 @@
 .brand-logo{display:block;width:172px;height:76px;object-fit:contain;background:#ddd}
 .footer-brand .brand-logo{width:150px;height:66px}
 @media(max-width:680px){.brand-logo{width:140px;height:61px}.footer-brand .brand-logo{width:132px;height:58px}}
+
+/* Keep the supplied RCCS mark compact and blended with the existing palette. */
+.site-header .brand-logo{display:block!important;flex:0 0 172px!important;width:172px!important;height:81px!important;max-width:172px!important;max-height:81px!important;object-fit:contain!important;background:transparent!important;mix-blend-mode:multiply}
+.site-footer .brand-logo{flex-basis:150px!important;width:150px!important;height:71px!important;max-width:150px!important;max-height:71px!important;filter:invert(1);mix-blend-mode:screen}
+@media(max-width:680px){.site-header .brand-logo{flex-basis:140px!important;width:140px!important;height:66px!important;max-width:140px!important;max-height:66px!important}.site-footer .brand-logo{flex-basis:132px!important;width:132px!important;height:62px!important;max-width:132px!important;max-height:62px!important}}
