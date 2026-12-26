@@ -21,6 +21,13 @@ if (year) year.textContent = new Date().getFullYear()
 
 const form = document.querySelector('#inquiry-form')
 const status = document.querySelector('#form-status')
+const projectType = form?.elements['Project type']
+const requestedType = new URLSearchParams(window.location.search).get('type')
+if (projectType && requestedType) {
+  const matchingOption = [...projectType.options].find((option) => option.textContent === requestedType)
+  if (matchingOption) projectType.value = matchingOption.value
+}
+
 form?.addEventListener('submit', (event) => {
   event.preventDefault()
   if (!form.reportValidity()) return
